@@ -2,8 +2,12 @@ Validation & Relevant implications:
 
 Relevant implications:
 
--Ethical  
--Usability 
+-Ethical 
+ 
+-Usability
+
 -Functionality  
+
 -Aesthetics  
+
 -End-user considerations 
