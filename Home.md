@@ -1,6 +1,7 @@
 Validation & Relevant implications:
 
 Relevant implications:
+
 -Ethical  
 -Usability 
 -Functionality  
