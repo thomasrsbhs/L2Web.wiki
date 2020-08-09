@@ -1,4 +1,4 @@
-Validation & Relevant implications:
+# **Validation & Relevant implications**
 
 Relevant implications:
 
